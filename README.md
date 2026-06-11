@@ -1,8 +1,6 @@
 # Actividad: 
 
-## 1. Mapeo de todas las relaciones
-
-# 1. Mapear todas las relaciones
+## 1. Mapear todas las relaciones
 
 * **Usuario ↔ Conector (M:N) vía Reserva**  
   Un usuario puede reservar distintos conectores y un conector puede ser reservado por distintos usuarios.  
